@@ -11,7 +11,7 @@ Module	Topic	Status
 3	Configure Applications	Completed
 4	Manage Data	Completed
 5	Configure Self Service	Completed
-6	Enable Productivity	In Progress
+6	Enable Productivity	Competed
 
 Module 6 – Enable Productivity
 
